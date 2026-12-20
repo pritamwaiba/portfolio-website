@@ -1,232 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pritam Waiba | UI/UX Designer</title>
-  <meta name="description" content="Portfolio of Your Name, a UI/UX designer.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pritam Waiba| Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Full Name, Web Developer and BCA Student." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ===== HEADER ===== -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#home" class="logo">
-        <span class="logo-mark">YN</span>
-        <span class="logo-text"><strong>Your Name</strong><small>UI/UX Designer</small></span>
-      </a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+  <!-- 1. NAVBAR (sticky) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Pritam<span>Waiba</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
-
-      <nav class="main-nav" id="mainNav">
+      <nav id="nav-links" class="nav-links" aria-label="Main navigation">
         <a href="#home" class="nav-link active">Home</a>
         <a href="#about" class="nav-link">About</a>
-        <a href="#portfolio" class="nav-link">Portfolio</a>
-        <a href="#skills" class="nav-link">Services</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
         <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Hire Me</a>
       </nav>
-
-      <a href="cv.pdf" download class="btn btn-primary header-cta">Download CV</a>
     </div>
   </header>
 
   <main>
-
-    <!-- ===== HERO ===== -->
-    <section class="hero" id="home">
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <span class="eyebrow dark">Hello, I'm</span>
-          <h1>Your <span class="accent">Name</span></h1>
-          <p class="hero-role">UI/UX Designer</p>
-          <p class="hero-desc">
-            I'm a creative designer based in [Your City, Country], passionate about crafting
-            beautiful, user-centered digital experiences that make a real impact.
+    <!-- 2. HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="label-amber">Hello, I'm</p>
+          <h1>Pritam <em>Waiba</em></h1>
+          <p class="typing-line">I'm a <span id="typing" class="typing"></span><span class="cursor" aria-hidden="true">|</span></p>
+          <p class="hero-intro">
+            I'm a BCA student passionate about web development and design. I love turning ideas into clean,
+            user-friendly websites. I'm currently learning HTML, CSS, JavaScript, and AI prompting.
           </p>
-          <div class="btn-row">
-            <a href="#portfolio" class="btn btn-primary">View My Work</a>
-            <a href="#contact" class="btn btn-light">Hire Me</a>
+          <div class="hero-buttons">
+            <a href="#experience" class="btn btn-primary">View My Work</a>
+            <a href="#" class="btn btn-outline" download>Download CV</a>
           </div>
-          <div class="socials">
-            <a href="#" aria-label="Behance">Be</a>
-            <a href="#" aria-label="Dribbble">Dr</a>
-            <a href="#" aria-label="LinkedIn">in</a>
-            <a href="#" aria-label="X">X</a>
+          <div class="socials" aria-label="Social links">
+            <a href="https://github.com/" aria-label="GitHub" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.100.8 2.200v3.300c0 .3.2.7.8.6A11.500 11.500 0 0 0 23.500 12C23.500 5.700 18.300.5 12 .5z"/></svg>
+            </a>
+            <a href="https://linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.75 9.75h3.8v1.6h.1c.5-1 1.800-2 3.700-2 4 0 4.700 2.600 4.700 6v5.900h-4v-5.200c0-1.300 0-2.900-1.800-2.900s-2 1.400-2 2.800v5.300h-4z"/></svg>
+            </a>
+            <a href="https://instagram.com/" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg>
+            </a>
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="hero-blob"></div>
-          <div class="hero-photo photo-slot">
-            <span>Your portrait</span>
-            <!-- Put your photo at images/profile.jpg -->
-            <img src="images/profile.jpg" alt="Portrait of Your Name" onerror="this.remove()">
+        <div class="hero-photo reveal">
+          <div class="photo-bg"></div>
+          <div class="photo-frame">
+            <img id="profile-img" src="images/profile.jpg" alt="Portrait of Your Full Name" />
+            <div class="initials" id="initials" aria-hidden="true">YN</div>
           </div>
-          <p class="handwritten tag-hero">Crafting better experiences</p>
+          <div class="badge-float"><strong>30+</strong> Projects</div>
         </div>
+      </div>
+
+      <!-- Stats row -->
+      <div class="container stats reveal">
+        <div class="stat"><span class="count" data-target="2">0</span><span class="plus">+</span><p>Projects</p></div>
+        <div class="stat"><span class="count" data-target="1">0</span><span class="plus">+</span><p>Years Learning</p></div>
+        <div class="stat"><span class="count" data-target="5">0</span><span class="plus">+</span><p>Skills</p></div>
+        <div class="stat"><span class="count" data-target="3">0</span><span class="plus">+</span><p>Happy Clients</p></div>
       </div>
     </section>
 
-    <!-- ===== SKILLS ===== -->
-    <section class="section" id="skills">
-      <div class="container skills-inner">
-        <div class="skills-intro reveal">
-          <span class="eyebrow">My Skills</span>
-          <h2>Design Skills That Bring Ideas to Life</h2>
-          <p>I use modern tools and creative thinking to design user-friendly and visually striking digital products.</p>
-          <a href="#portfolio" class="btn btn-outline">Explore Services</a>
-        </div>
-
-        <div class="skills-grid">
-          <article class="skill-card reveal">
-            <div class="skill-icon">Fi</div>
-            <h3>Figma</h3>
-            <p>UI/UX Design</p>
-            <div class="bar-row"><div class="bar"><div class="bar-fill" data-level="90"></div></div><span>90%</span></div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-icon">Ps</div>
-            <h3>Photo Editing</h3>
-            <p>Visual Design</p>
-            <div class="bar-row"><div class="bar"><div class="bar-fill" data-level="80"></div></div><span>80%</span></div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-icon">Ai</div>
-            <h3>Vector Graphics</h3>
-            <p>Graphics</p>
-            <div class="bar-row"><div class="bar"><div class="bar-fill" data-level="75"></div></div><span>75%</span></div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-icon">&lt;/&gt;</div>
-            <h3>HTML &amp; CSS</h3>
-            <p>Web Development</p>
-            <div class="bar-row"><div class="bar"><div class="bar-fill" data-level="70"></div></div><span>70%</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== ABOUT ===== -->
-    <section class="section about" id="about">
-      <div class="container about-inner">
-        <div class="about-visual reveal">
-          <div class="about-blob"></div>
-          <div class="about-photo photo-slot">
-            <span>Photo of you working</span>
-            <!-- Put your photo at images/about.jpg -->
-            <img src="images/about.jpg" alt="Your Name working on a laptop" onerror="this.remove()">
-          </div>
-          <p class="handwritten tag-about">Creative thinker</p>
-          <div class="exp-badge">
-            <span class="exp-icon">★</span>
-            <div><strong>3+</strong><small>Years of Experience</small></div>
-          </div>
-        </div>
-
-        <div class="about-text reveal">
-          <span class="eyebrow gray">About Me</span>
-          <h2>I'm Your Name<br><span class="light">UI/UX Designer</span></h2>
+    <!-- 3. ABOUT / SKILLS -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="label"><i class="dash"></i> About Me</p>
+          <h2>Designing and building <em>clean</em> websites</h2>
           <p>
-            I'm a passionate UI/UX designer who loves turning complex problems into simple, elegant designs.
-            [Write two or three sentences about your background, what you study or have built, and the kind of work you want to do.]
+            I'm a 1st semester BCA student based in Kathmandu, Nepal. I enjoy turning ideas into responsive,
+            easy-to-use websites. I have built 2 personal projects and I'm always learning something new.
           </p>
-          <div class="stats">
-            <div><strong class="count" data-target="3" data-suffix="+">0</strong><span>Years Experience</span></div>
-            <div><strong class="count" data-target="50" data-suffix="+">0</strong><span>Projects Completed</span></div>
-            <div><strong class="count" data-target="30" data-suffix="+">0</strong><span>Happy Clients</span></div>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Canva</span>
           </div>
-          <a href="#contact" class="btn btn-primary">Let's Work Together <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="skills reveal">
+          <div class="skill"><div class="skill-top"><span>HTML</span><span>85%</span></div><div class="bar"><div class="fill" data-width="85"></div></div></div>
+          <div class="skill"><div class="skill-top"><span>CSS</span><span>75%</span></div><div class="bar"><div class="fill" data-width="75"></div></div></div>
+          <div class="skill"><div class="skill-top"><span>JavaScript</span><span>55%</span></div><div class="bar"><div class="fill" data-width="55"></div></div></div>
+          <div class="skill"><div class="skill-top"><span>Python</span><span>45%</span></div><div class="bar"><div class="fill" data-width="45"></div></div></div>
+          <div class="skill"><div class="skill-top"><span>Canva</span><span>80%</span></div><div class="bar"><div class="fill" data-width="80"></div></div></div>
         </div>
       </div>
     </section>
 
-    <!-- ===== PORTFOLIO ===== -->
-    <section class="section" id="portfolio">
+    <!-- 4. EDUCATION & EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container exp-grid">
+        <article class="card-gray reveal">
+          <div class="card-head">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+            </span>
+            <h3>Education</h3>
+          </div>
+          <ul class="timeline">
+            <li><span class="year">2026 - Present</span><strong>Your College Name</strong><small>Bachelor of Computer Applications (BCA)</small></li>
+            <li><span class="year">2024 - 2026</span><strong>Your +2 School</strong><small>Higher Secondary (+2)</small></li>
+            <li><span class="year">2022 - 2024</span><strong>Your School</strong><small>Secondary Education (SEE)</small></li>
+          </ul>
+        </article>
+
+        <article class="card-gray reveal">
+          <div class="card-head">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </span>
+            <h3>Work Experience</h3>
+          </div>
+          <ul class="timeline">
+            <li><span class="year">2026</span><strong>Project 1: Personal Portfolio</strong><small>HTML, CSS, JavaScript</small></li>
+            <li><span class="year">2026</span><strong>Project 2: To-Do App</strong><small>JavaScript, Local Storage</small></li>
+            <li><span class="year">2025</span><strong>Project 3: Poster Designs</strong><small>Canva, Graphic Design</small></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. PRICING -->
+    <section id="pricing" class="pricing">
       <div class="container">
-        <div class="section-head reveal">
+        <div class="pricing-head reveal">
           <div>
-            <span class="eyebrow">My Portfolio</span>
-            <h2>Featured Projects</h2>
-            <p>A collection of my recent work, showing my skills in UI/UX design, visual design and creative problem solving.</p>
+            <p class="label light"><i class="dash"></i> Pricing Table</p>
+            <h2>My <em>Pricing Model</em></h2>
           </div>
-          <a href="#portfolio" class="link-arrow">View All Projects <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn btn-amber">Get Started
+            <span class="circle-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
         </div>
 
-        <div class="projects-grid">
-          <a href="#" class="project-card reveal">
-            <div class="project-img photo-slot"><span>Project screenshot</span><img src="images/project1.jpg" alt="Mobile app design project" onerror="this.remove()"></div>
-            <div class="project-info"><div><h3>Mobile App Design</h3><p>[Project name]</p></div><span class="arrow-btn" aria-hidden="true">→</span></div>
-          </a>
-          <a href="#" class="project-card reveal">
-            <div class="project-img photo-slot"><span>Project screenshot</span><img src="images/project2.jpg" alt="Website design project" onerror="this.remove()"></div>
-            <div class="project-info"><div><h3>Website Design</h3><p>[Project name]</p></div><span class="arrow-btn" aria-hidden="true">→</span></div>
-          </a>
-          <a href="#" class="project-card reveal">
-            <div class="project-img photo-slot"><span>Project screenshot</span><img src="images/project3.jpg" alt="Dashboard UI project" onerror="this.remove()"></div>
-            <div class="project-info"><div><h3>Dashboard UI</h3><p>[Project name]</p></div><span class="arrow-btn" aria-hidden="true">→</span></div>
-          </a>
-          <a href="#" class="project-card reveal">
-            <div class="project-img photo-slot"><span>Project screenshot</span><img src="images/project4.jpg" alt="Branding design project" onerror="this.remove()"></div>
-            <div class="project-info"><div><h3>Branding Design</h3><p>[Project name]</p></div><span class="arrow-btn" aria-hidden="true">→</span></div>
-          </a>
+        <div class="price-grid">
+          <!-- Hourly -->
+          <article class="price-card reveal" tabindex="0">
+            <button class="arrow-btn" aria-label="Choose Hourly plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
+            <h3>Hourly</h3>
+            <div class="price-box"><span class="price">$80</span><span class="per">/Hour</span></div>
+            <ul class="features">
+              <li>Single page design</li><li>Responsive layout</li><li>Basic SEO setup</li>
+              <li class="off">Custom animations</li><li class="off">Priority support</li><li class="off">Free maintenance</li>
+            </ul>
+          </article>
+          <!-- Monthly (highlighted) -->
+          <article class="price-card featured reveal" tabindex="0">
+            <button class="arrow-btn" aria-label="Choose Monthly plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
+            <h3>Monthly</h3>
+            <div class="price-box"><span class="price">$9,600</span><span class="per">/Month</span></div>
+            <ul class="features">
+              <li>Multi-page website</li><li>Responsive layout</li><li>Custom animations</li><li>Contact form setup</li>
+              <li class="off">Dedicated support</li><li class="off">Free maintenance</li><li class="off">Analytics report</li>
+            </ul>
+          </article>
+          <!-- Quarterly -->
+          <article class="price-card reveal" tabindex="0">
+            <button class="arrow-btn" aria-label="Choose Quarterly plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
+            <h3>Yearly</h3>
+            <div class="price-box"><span class="price">$28,800</span><span class="per">/Yearly</span></div>
+            <ul class="features">
+              <li>Full website build</li><li>Custom animations</li><li>Dedicated support</li><li>Free maintenance</li><li>Analytics report</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ===== CONTACT BANNER ===== -->
-    <section class="section contact" id="contact">
-      <div class="container">
-        <div class="cta-band reveal">
-          <span class="cta-blob cta-blob-1"></span>
-          <span class="cta-blob cta-blob-2"></span>
-          <div class="cta-inner">
-            <div class="cta-text">
-              <span class="eyebrow light-pink">Let's Talk</span>
-              <h2>Got a Project in Mind?</h2>
-              <p>I'm always open to new opportunities, collaborations and exciting projects. Let's create something amazing together.</p>
-              <p class="cta-email">Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    <!-- 6. CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="label"><i class="dash"></i> Contact Us</p>
+          <h2>Let's Talk for <em>Your Next Projects</em></h2>
+          <p>Have an idea or a project in mind? Send me a message and I'll get back to you as soon as I can.</p>
+          <ul class="contact-list">
+            <li><span class="icon-round" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.900v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.300 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></svg></span><div><small>Phone</small><a href="tel:+9779800000000">+977 9800000000</a></div></li>
+            <li><span class="icon-round" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><small>Email</small><a href="mailto:you@example.com">you@example.com</a></div></li>
+            <li><span class="icon-round" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg></span><div><small>Social</small><a href="https://instagram.com/" target="_blank" rel="noopener">@yourhandle</a></div></li>
+            <li><span class="icon-round" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small>Address</small><span>Kathmandu, Nepal</span></div></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="form reveal" novalidate>
+          <div class="field">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            <span class="error" aria-live="polite"></span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="error" aria-live="polite"></span>
             </div>
-            <a href="mailto:you@example.com" class="btn btn-primary">Contact Me <span aria-hidden="true">→</span></a>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+977 98XXXXXXXX" required />
+              <span class="error" aria-live="polite"></span>
+            </div>
           </div>
-        </div>
+          <div class="field">
+            <label for="interest">I'm Interested In</label>
+            <select id="interest" name="interest" required>
+              <option value="">Select a service</option>
+              <option>Website Development</option>
+              <option>UI / Graphic Design</option>
+              <option>Portfolio Website</option>
+              <option>Other</option>
+            </select>
+            <span class="error" aria-live="polite"></span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="budget">Budget Range (USD)</label>
+              <select id="budget" name="budget" required>
+                <option value="">Select budget</option>
+                <option>Under $500</option>
+                <option>$500 - $2,000</option>
+                <option>$2,000 - $10,000</option>
+                <option>$10,000+</option>
+              </select>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="country">Country</label>
+              <select id="country" name="country" required>
+                <option value="">Select country</option>
+                <option>Nepal</option><option>India</option><option>United States</option>
+                <option>United Kingdom</option><option>Australia</option><option>Other</option>
+              </select>
+              <span class="error" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project" required></textarea>
+            <span class="error" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn-dark">Submit
+            <span class="circle-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </button>
+          <p class="success" id="success" role="status" hidden>Thank you! Your message has been sent successfully.</p>
+        </form>
       </div>
     </section>
-
   </main>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <a href="#home" class="logo small">
-          <span class="logo-mark">YN</span>
-          <span class="logo-text"><strong>Your Name</strong><small>UI/UX Designer</small></span>
-        </a>
-        <nav class="footer-nav">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#portfolio">Portfolio</a>
-          <a href="#skills">Services</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <div class="socials plain">
-          <a href="#" aria-label="Behance">Be</a>
-          <a href="#" aria-label="Dribbble">Dr</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="X">X</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span id="year">2026</span> Your Name. All rights reserved.</span>
-        <span>Designed for a better web.</span>
+  <!-- 7. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo light">Your<span>Name</span></a>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a>
+        <a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="socials small">
+        <a href="https://github.com/" aria-label="GitHub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.500 11.500 0 0 0 23.500 12C23.500 5.700 18.300.5 12 .5z"/></svg></a>
+        <a href="https://linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.980 3.500a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5zM3 9.750h4v11.500H3zM9.750 9.750h3.800v1.600h.1c.5-1 1.800-2 3.700-2 4 0 4.700 2.600 4.700 6v5.900h-4v-5.200c0-1.300 0-2.900-1.800-2.900s-2 1.400-2 2.800v5.300h-4z"/></svg></a>
+        <a href="https://instagram.com/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg></a>
       </div>
     </div>
+    <p class="copyright">&copy; <span id="year"></span> Your Full Name. All rights reserved.</p>
   </footer>
 
   <script src="script.js"></script>
