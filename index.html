@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Your Name, a UI/UX designer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">YN</span>
+        <span class="logo-text"><strong>Your Name</strong><small>UI/UX Designer</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#skills" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="cv.pdf" download class="btn btn-primary header-cta">Download CV</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="eyebrow dark">Hello, I'm</span>
+          <h1>Your <span class="accent">Name</span></h1>
+          <p class="hero-role">UI/UX Designer</p>
+          <p class="hero-desc">
+            I'm a creative designer based in [Your City, Country], passionate about crafting
+            beautiful, user-centered digital experiences that make a real impact.
+          </p>
+          <div class="btn-row">
+            <a href="#portfolio" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-light">Hire Me</a>
+          </div>
+          <div class="socials">
+            <a href="#" aria-label="Behance">Be</a>
+            <a href="#" aria-label="Dribbble">Dr</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="X">X</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-blob"></div>
+          <div class="hero-photo photo-slot">
+            <span>Your portrait</span>
+            <!-- Put your photo at images/profile.jpg -->
+            <img src="images/profile.jpg" alt="Portrait of Your Name" onerror="this.remove()">
+          </div>
+          <p class="handwritten tag-hero">Crafting better experiences</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills">
+      <div class="container skills-inner">
+        <div class="skills-intro reveal">
+          <span class="eyebrow">My Skills</span>
+          <h2>Design Skills That Bring Ideas to Life</h2>
+          <p>I use modern tools and creative thinking to design user-friendly and visually striking digital products.</p>
+          <a href="#portfolio" class="btn btn-outline">Explore Services</a>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">Fi</div>
+            <h3>Figma</h3>
+            <p>UI/UX Design</p>
+            <div class="bar-row"><div class="bar"><div class="bar-fill" data-level="90"></div></div><span>90%</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">Ps</div>
+            <h3>Photo Editing</h3>
+            <p>Visual Design</p>
+            <div class="bar-row"><div class="bar"><div class="bar-fill" data-level="80"></div></div><span>80%</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">Ai</div>
+            <h3>Vector Graphics</h3>
+            <p>Graphics</p>
+            <div class="bar-row"><div class="bar"><div class="bar-fill" data-level="75"></div></div><span>75%</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>HTML &amp; CSS</h3>
+            <p>Web Development</p>
+            <div class="bar-row"><div class="bar"><div class="bar-fill" data-level="70"></div></div><span>70%</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about" id="about">
+      <div class="container about-inner">
+        <div class="about-visual reveal">
+          <div class="about-blob"></div>
+          <div class="about-photo photo-slot">
+            <span>Photo of you working</span>
+            <!-- Put your photo at images/about.jpg -->
+            <img src="images/about.jpg" alt="Your Name working on a laptop" onerror="this.remove()">
+          </div>
+          <p class="handwritten tag-about">Creative thinker</p>
+          <div class="exp-badge">
+            <span class="exp-icon">★</span>
+            <div><strong>3+</strong><small>Years of Experience</small></div>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <span class="eyebrow gray">About Me</span>
+          <h2>I'm Your Name<br><span class="light">UI/UX Designer</span></h2>
+          <p>
+            I'm a passionate UI/UX designer who loves turning complex problems into simple, elegant designs.
+            [Write two or three sentences about your background, what you study or have built, and the kind of work you want to do.]
+          </p>
+          <div class="stats">
+            <div><strong class="count" data-target="3" data-suffix="+">0</strong><span>Years Experience</span></div>
+            <div><strong class="count" data-target="50" data-suffix="+">0</strong><span>Projects Completed</span></div>
+            <div><strong class="count" data-target="30" data-suffix="+">0</strong><span>Happy Clients</span></div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Let's Work Together <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">My Portfolio</span>
+            <h2>Featured Projects</h2>
+            <p>A collection of my recent work, showing my skills in UI/UX design, visual design and creative problem solving.</p>
+          </div>
+          <a href="#portfolio" class="link-arrow">View All Projects <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="projects-grid">
+          <a href="#" class="project-card reveal">
+            <div class="project-img photo-slot"><span>Project screenshot</span><img src="images/project1.jpg" alt="Mobile app design project" onerror="this.remove()"></div>
+            <div class="project-info"><div><h3>Mobile App Design</h3><p>[Project name]</p></div><span class="arrow-btn" aria-hidden="true">→</span></div>
+          </a>
+          <a href="#" class="project-card reveal">
+            <div class="project-img photo-slot"><span>Project screenshot</span><img src="images/project2.jpg" alt="Website design project" onerror="this.remove()"></div>
+            <div class="project-info"><div><h3>Website Design</h3><p>[Project name]</p></div><span class="arrow-btn" aria-hidden="true">→</span></div>
+          </a>
+          <a href="#" class="project-card reveal">
+            <div class="project-img photo-slot"><span>Project screenshot</span><img src="images/project3.jpg" alt="Dashboard UI project" onerror="this.remove()"></div>
+            <div class="project-info"><div><h3>Dashboard UI</h3><p>[Project name]</p></div><span class="arrow-btn" aria-hidden="true">→</span></div>
+          </a>
+          <a href="#" class="project-card reveal">
+            <div class="project-img photo-slot"><span>Project screenshot</span><img src="images/project4.jpg" alt="Branding design project" onerror="this.remove()"></div>
+            <div class="project-info"><div><h3>Branding Design</h3><p>[Project name]</p></div><span class="arrow-btn" aria-hidden="true">→</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT BANNER ===== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="cta-band reveal">
+          <span class="cta-blob cta-blob-1"></span>
+          <span class="cta-blob cta-blob-2"></span>
+          <div class="cta-inner">
+            <div class="cta-text">
+              <span class="eyebrow light-pink">Let's Talk</span>
+              <h2>Got a Project in Mind?</h2>
+              <p>I'm always open to new opportunities, collaborations and exciting projects. Let's create something amazing together.</p>
+              <p class="cta-email">Email: <a href="mailto:you@example.com">you@example.com</a></p>
+            </div>
+            <a href="mailto:you@example.com" class="btn btn-primary">Contact Me <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="logo small">
+          <span class="logo-mark">YN</span>
+          <span class="logo-text"><strong>Your Name</strong><small>UI/UX Designer</small></span>
+        </a>
+        <nav class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#skills">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="socials plain">
+          <a href="#" aria-label="Behance">Be</a>
+          <a href="#" aria-label="Dribbble">Dr</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="X">X</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Your Name. All rights reserved.</span>
+        <span>Designed for a better web.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
